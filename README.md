@@ -1,1 +1,2 @@
 # Dashboard
+Visualization work on sales data The sales dashboard provides a clear view of business performance by tracking key metrics such as total sales, revenue, profit, and top-selling products. It highlights sales trends over time, compares regional or category performance, and identifies customer buying patterns. This helps in quick decision-making, spotting growth opportunities, and improving overall sales strategy.
